@@ -1,0 +1,125 @@
+/* Global */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f5f5;
+    color: #222;
+}
+
+/* Header / Hero */
+header {
+    position: relative;
+    overflow: hidden;
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Background video */
+.header-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+}
+
+/* Dark overlay */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.45);
+    z-index: -1;
+}
+
+/* Center content */
+.header-content {
+    text-align: center;
+    color: white;
+    z-index: 10;
+}
+
+.header-content h1 {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+/* Navigation */
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: white;
+    font-size: 22px;
+    transition: 0.2s ease;
+}
+
+nav a:hover {
+    color: #ff6600;
+}
+
+/* Sections */
+section {
+    padding: 60px 40px;
+    background-color: white;
+    margin: 40px auto;
+    width: 80%;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.skills-container span {
+    display: inline-block;
+    background: #eee;
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 6px;
+}
+
+/* Project cards */
+#projects img {
+    width: 100%;
+    max-width: 600px;
+    display: block;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.project-block {
+    margin-bottom: 40px;
+}
+
+/* Contact form */
+form input,
+form textarea,
+form button {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #aaa;
+}
+
+form button {
+    background-color: #111;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #ff6600;
+}
+
+/* Footer */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}

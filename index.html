@@ -1,0 +1,85 @@
+<!-- Updated Portfolio using the second layout style -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="overlay"></div>
+
+    <div class="header-content">
+        <h1>Ankit KC</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </div>
+
+    <video autoplay loop muted playsinline class="header-video">
+        <source src="mov_bbb.mp4" type="video/mp4">
+    </video>
+</header>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>I am a good citizen of Nepal. I am 19 years old.</p>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-container">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project-block">
+        <img src="weather.jpg" alt="Weather App">
+        <h3>Weather Forecasting</h3>
+        <p>Weather forecasting project displaying weather of various places using api.</p>
+    </div>
+
+    <div class="project-block">
+        <img src="concert.jpg" alt="Concert">
+        <h3>Concert at Purple Haze last year.</h3>
+    </div>
+
+    <div class="project-block">
+        <img src="bank.jpg" alt="Banking System">
+        <h3>Banking System project.</h3>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <form id="contact-form-id">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message"></textarea>
+        <button type="submit">Send</button>
+    </form>
+
+    <div id="form-message"></div>
+</section>
+
+<footer>
+    © 2025 My Portfolio
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
